@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T08:33:43Z",
+  "updated": "2026-11-30T09:25:20Z",
   "source": "arXiv",
   "generated_by": "ai",
   "topics": [
@@ -10,6 +10,156 @@
   ],
   "count": 16,
   "papers": [
+    {
+      "id": "2611.37352v1",
+      "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
+      "authors": [
+        "Haotian Lan"
+      ],
+      "published": "2026-11-27",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2611.37352v1",
+      "pdf": "https://arxiv.org/pdf/2611.37352v1",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "abstract": "Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological computing framework operating independently of the general-purpose language model responsible for linguistic interaction. PMM maintains personality, affective, cognitive, and experiential states and connects them to action evaluation, self-monitoring, and long-term updating. Five experiments examined personality conditioning, cognitive appraisal, affect-related behavior, record-grounded self-evaluation, and longitudinal learning. Experiments E01-E04 yielded 457 complete records. In E01, PMM achieved task quality comparable to persona prompting: 62 of 64 matched decisions retained the same core action, while mean final response length decreased by 67.98%, with substantially greater internal token use. E02 identified trait-specific contributions to action appraisal despite frequent convergence in final choices. E03 observed differences in expression and appraisal, alongside discrepancies between assigned and effective runtime affective states. E04 distinguished maintained choices, implementation adjustments, and core decision changes through record-grounded self-evaluation. In E05, 48 longitudinal trajectories comprising 576 events showed experience-dependent personality changes that preserved initial individual differences and increased changes in responsibility planning relative to memory-only learning. These findings provide a computational approach for tracing persistent psychological states through decision-making, short-term dynamics, self-evaluation, and experiential development.",
+      "summary": "Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2611.36012v1",
+      "title": "CHiLLER: Calibrated Human-in-the-Loop Short-Answer Grading with Grounded Feedback",
+      "authors": [
+        "Pranav Raikote",
+        "Korbinian Randl",
+        "Ioanna Miliou",
+        "Panagiotis Papapetrou"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2611.36012v1",
+      "pdf": "https://arxiv.org/pdf/2611.36012v1",
+      "categories": [
+        "cs.CL",
+        "cs.HC",
+        "cs.IR"
+      ],
+      "abstract": "Large Language Models (LLMs) offer promising capabilities for automated grading, but their adoption in educational assessment raises concerns about grading reliability, transparency, and student data privacy. We present CHiLLER, an on-premise, human-in-the-loop grading system built on open-weight LLMs. The system combines calibrated confidence-based routing, which selectively defers uncertain predictions to teachers, with gradient-based token attribution and retrieval-grounded feedback from course materials. Teachers can inspect predictions, adjust grades, and provide corrections for subsequent model adaptation. Evaluated on 180 held-out student answers, the system routes only 16.1% of answers for human review while capturing 75% of large grading errors. By integrating selective grading, explainability, and source-grounded feedback in a locally deployable architecture, CHiLLER offers a practical approach to AI-assisted assessment that preserves teacher oversight and avoids transmitting student data to external providers.",
+      "summary": "Large Language Models (LLMs) offer promising capabilities for automated grading, but their adoption in educational assessment raises concerns about grading reliability, transparency, and student data privacy. We present CHiLLER, an on-premise, human-in-the-loop grading system bui…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2611.36449v1",
+      "title": "Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development",
+      "authors": [
+        "Sabbir Bin Abdul Latif",
+        "Md Raihan",
+        "Md. Mahfuzul Ahsan",
+        "MD. Fakhruddin Gazzali",
+        "Jannatun Noor"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "topic": "AI-Assisted Creativity",
+      "url": "https://arxiv.org/abs/2611.36449v1",
+      "pdf": "https://arxiv.org/pdf/2611.36449v1",
+      "categories": [
+        "cs.SE",
+        "cs.HC"
+      ],
+      "abstract": "Large Language Models generate code, but not the responsibility that writing it carried, so the effort AI-assisted development was meant to remove moves elsewhere. We studied where, via a mixed-methods study of Bangladeshi developers: 116 survey respondents, plus contextual inquiry and interviews with 14 developers building an application with their own tools. Developers moved planning into files the agent reads automatically, drew deliberate delegation boundaries, treated token cost as an active constraint, and let verification absorb most of the time AI saved; comprehension tracked authorship or shared convention, not seniority. Careful reading tracked less automation bias and fewer accepted bugs. We name this the competence paradox of vibe coding: a tool marketed as flattening expertise instead rewards a second, undocumented expertise in operating it, visible in instruction files teams write but never validate. We translate this into design implications and embody them in Better Skills, a proof-of-concept skill generator.",
+      "summary": "Large Language Models generate code, but not the responsibility that writing it carried, so the effort AI-assisted development was meant to remove moves elsewhere. We studied where, via a mixed-methods study of Bangladeshi developers: 116 survey respondents, plus contextual inqui…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2611.31532v1",
+      "title": "Can LLM-Simulated Respondents Pre-Test Survey Questions? Evidence From Preregistered Prospective Validation",
+      "authors": [
+        "Sristi Bafna",
+        "Mac MacComas",
+        "Michael Bader",
+        "Kristina Gligorić"
+      ],
+      "published": "2026-11-23",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2611.31532v1",
+      "pdf": "https://arxiv.org/pdf/2611.31532v1",
+      "categories": [
+        "cs.CL",
+        "cs.HC",
+        "cs.SI"
+      ],
+      "abstract": "Large language models (LLMs) can be conditioned to simulate behavioral responses, including survey responses, but it remains unclear whether and how these simulations can support downstream research tasks. Here, we evaluate whether simulated respondents can support pre-testing new candidate survey questions before fielding them, operationalized as prioritizing candidate survey items. Specifically, we rank candidate questions by their mean responses, which can reveal ceiling or floor effects; their variance, which indicates whether responses contain meaningful variation; and differences between subpopulations, which indicate whether questions capture distinctions between relevant groups within a population. We introduce a preregistered, prospective evaluation that commits model predictions before target human responses exist, ruling out memorization of those responses by design. Using two waves of a local survey (2025: N = 1,271; 2026: N = 1,161), we built simulated respondents from 2025 participants and preregistered GPT-4.1 predictions for 22 questions introduced in 2026. Simulations accurately ranked questions by mean responses (Spearman \\r{ho} = 0.71) and anticipated which questions distinguished city from county residents (\\r{ho} = 0.88), Black from White residents (\\r{ho} = 0.68), and employed from unemployed residents (\\r{ho} = 0.57), suggesting simulations can help prioritize questions before fielding. More broadly, our prospective, preregistered design provides a general framework for evaluating AI simulations without contamination from memorized target outcomes.",
+      "summary": "Large language models (LLMs) can be conditioned to simulate behavioral responses, including survey responses, but it remains unclear whether and how these simulations can support downstream research tasks. Here, we evaluate whether simulated respondents can support pre-testing ne…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2611.30674v1",
+      "title": "The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing",
+      "authors": [
+        "José Carlos Arcoverde"
+      ],
+      "published": "2026-11-23",
+      "source": "arXiv",
+      "topic": "LLM User Simulation",
+      "url": "https://arxiv.org/abs/2611.30674v1",
+      "pdf": "https://arxiv.org/pdf/2611.30674v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "abstract": "Usability testing depends on people, and people's time does not speed up at the pace that software production demands. Large language models (LLMs) now promise to remove people from testing by generating simulated users that browse websites, answer questionnaires and give interviews. This paper examines how academic research understands that promise. It combines a critical literature review with a genealogical reading that follows the simulated user from the cognitive models of the 1980s to current generative agents. The paper makes four claims. First, testing without the user is an old aim of human-computer interaction (HCI), and cost has always justified it. Second, the validity criterion for user models shifted from predictive precision to believability, and recent studies that return to precision report weak results. Third, simulated participants conflict with the values of academic research and with methods that treat participation as a political right, with Participatory Design as the limit case. Fourth, the Latin American literature found in this review uses generative AI to support expert inspection and contains no study of synthetic users. That gap leaves open questions about who gets represented and about research ethics regulation in Brazil. The paper closes with an agenda of open problems. As part of its method, it reports that the review itself used an LLM as research assistant, and it discusses what that implies.",
+      "summary": "Usability testing depends on people, and people's time does not speed up at the pace that software production demands. Large language models (LLMs) now promise to remove people from testing by generating simulated users that browse websites, answer questionnaires and give intervi…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2611.28870v1",
+      "title": "Postpartum Sense-Making and AI in a Fragmented Care System",
+      "authors": [
+        "Diana Freed",
+        "Maja Mishevska"
+      ],
+      "published": "2026-11-21",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2611.28870v1",
+      "pdf": "https://arxiv.org/pdf/2611.28870v1",
+      "categories": [
+        "cs.HC",
+        "cs.CY"
+      ],
+      "abstract": "Postpartum women must navigate health information across a fragmented landscape of clinicians, peers, online communities, influencers, and, increasingly, large language models (LLMs). Existing evaluations of LLMs in health contexts primarily ask whether systems provide accurate, safe, and readable information. We argue that these criteria, while essential, are insufficient for understanding how LLMs may affect postpartum care. LLMs enter an information ecology in which women are already required to reconcile competing forms of expertise, determine whether their experiences are normal or concerning, and decide when and where to seek care. At the same time, online representations of motherhood and femininity shape which postpartum experiences are made visible and what forms of self-management are expected of women. Drawing together research on postpartum care gaps, online help-seeking, influencer cultures, gendered responsibility, and AI-supported health information, we position LLMs as emerging intermediaries within this broader care infrastructure. We argue that evaluating postpartum AI requires examining not only information quality, but also how these systems shape epistemic coordination, transitions to formal care, and the distribution of responsibility for making fragmented systems of care work.",
+      "summary": "Postpartum women must navigate health information across a fragmented landscape of clinicians, peers, online communities, influencers, and, increasingly, large language models (LLMs). Existing evaluations of LLMs in health contexts primarily ask whether systems provide accurate,…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2611.28823v1",
+      "title": "When Being Wrong Is Right: Reverse-Capability Audio CAPTCHAs through Psychoacoustic Design",
+      "authors": [
+        "Mingjie Bao",
+        "Yu Dai",
+        "Guangke Chen",
+        "Guozhu Meng"
+      ],
+      "published": "2026-11-21",
+      "source": "arXiv",
+      "topic": "LLM User Simulation",
+      "url": "https://arxiv.org/abs/2611.28823v1",
+      "pdf": "https://arxiv.org/pdf/2611.28823v1",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.HC",
+        "cs.SD"
+      ],
+      "abstract": "Large audio-language models (LALMs) have recently been shown to bypass audio CAPTCHAs designed around limitations of automatic speech recognition. To address this threat, we introduce reverse-capability verification, a general CAPTCHA framework that reverses the conventional human-easy, machine-hard relationship with respect to the physical ground truth. It selects challenges in which stable human perceptual limitations cause the human-reference answer to differ from the physical ground truth, while machine analysis tends toward that truth. Because the verifier accepts the human-reference answer, advanced solver capabilities and resulting improved recovery of the physical ground truth may instead strengthen the human-machine separation. We instantiate the framework through psychoacoustics and design two audio CAPTCHAs: HIPI, a classification task, and YINGCHEN, a counting task, together with their conjunctive composition. Across seven LALMs and eight attack strategies, the maximum observed machine acceptance rates are 19%, 17%, and 3% for HIPI, YINGCHEN, and their composition, respectively, compared with 45-100% for nine prior schemes. A multidimensional human usability study yields corresponding human acceptance rates of 78%, 90%, and 76%, while maintaining competitive efficiency and satisfaction. Further analysis demonstrates that advanced LALMs tend toward physical ground truth. These results show that reverse-capability verification substantially reduces machine acceptance while retaining high human acceptance through an approach different from conventional CAPTCHAs.",
+      "summary": "Large audio-language models (LALMs) have recently been shown to bypass audio CAPTCHAs designed around limitations of automatic speech recognition. To address this threat, we introduce reverse-capability verification, a general CAPTCHA framework that reverses the conventional huma…",
+      "summary_zh": ""
+    },
     {
       "id": "2611.25577v1",
       "title": "Design and Evaluation of Epira: An Automated Interview System for Case Investigation and Contact Tracing",
@@ -105,7 +255,7 @@
       "summary_zh": ""
     },
     {
-      "id": "2611.22033v1",
+      "id": "2611.22033v2",
       "title": "Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents",
       "authors": [
         "Adi Krishnamoorthy",
@@ -114,8 +264,8 @@
       "published": "2026-11-17",
       "source": "arXiv",
       "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.22033v1",
-      "pdf": "https://arxiv.org/pdf/2611.22033v1",
+      "url": "https://arxiv.org/abs/2611.22033v2",
+      "pdf": "https://arxiv.org/pdf/2611.22033v2",
       "categories": [
         "cs.AI",
         "cs.CL",
@@ -127,7 +277,7 @@
       "summary_zh": ""
     },
     {
-      "id": "2611.22006v1",
+      "id": "2611.22006v2",
       "title": "Supporting Researcher Control in AI-Assisted Social Media Analysis: A Mixed-Methods Study of AI4OSN",
       "authors": [
         "Qile Wang",
@@ -142,13 +292,13 @@
       "published": "2026-11-16",
       "source": "arXiv",
       "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.22006v1",
-      "pdf": "https://arxiv.org/pdf/2611.22006v1",
+      "url": "https://arxiv.org/abs/2611.22006v2",
+      "pdf": "https://arxiv.org/pdf/2611.22006v2",
       "categories": [
         "cs.HC"
       ],
-      "abstract": "High-quality annotated datasets are critical for advancing computational social science (CSS) research, yet collecting, curating, and analyzing large-scale data from dynamic sources such as online social networks (OSNs) remains a persistent bottleneck. Researchers must also translate substantive questions into queries, relevance criteria, and defensible interpretations. Large language models (LLMs) can assist, but they can also obscure the judgments, potentially reducing researcher oversight and critical evaluation. We present AI4OSN, a mixed-initiative platform that keeps researchers in control of data collection, relevance labeling, and sensemaking while making AI assistance available as an inspectable advisory resource. In a systematic user study (N=18) using X/Twitter data, participants reported above-benchmark perceived usability (mean SUS score of 79.7), increased confidence in LLM-assisted annotation and analysis tasks, and low cognitive workload during AI-supported sensemaking. Notably, novice participants showed descriptively greater alignment and higher reported agreement with AI output than experienced participants, underscoring the need to support differentiated verification practices across expertise levels. Overall, this work contributes both a human-centered system for social data analysis and empirical insights into how AI-assisted interfaces shape researcher behavior, trust, and decision-making. Our findings highlight design opportunities and tensions in building accessible, transparent, and agentic AI systems for social media and web research.",
-      "summary": "High-quality annotated datasets are critical for advancing computational social science (CSS) research, yet collecting, curating, and analyzing large-scale data from dynamic sources such as online social networks (OSNs) remains a persistent bottleneck. Researchers must also trans…",
+      "abstract": "High-quality annotated datasets are critical for advancing computational social science (CSS) research, yet collecting, curating, and analyzing large-scale data from dynamic sources, such as online social networks (OSNs), remain persistent bottlenecks. Researchers must also translate substantive questions into queries, relevance criteria, and defensible interpretations. Large language models (LLMs) can assist but can also obscure judgments, potentially reducing researcher oversight and critical evaluation. We present AI4OSN, a mixed-initiative platform that keeps researchers in control of data collection, relevance labeling, and sensemaking while making AI assistance available as an inspectable advisory resource. In a systematic user study (N=18) using X/Twitter data, participants reported above-benchmark perceived usability (mean SUS score of 79.7), increased self-reported confidence in data collection, labeling, and analysis. Notably, novice participants showed descriptively greater alignment and higher reported agreement with AI output than experienced participants, underscoring the need to support differentiated verification practices across expertise levels. These group comparisons are exploratory and motivate controlled follow-up studies of how AI assistance shapes confidence and annotation quality. Overall, this work contributes both a human-centered system for social data analysis and empirical insights into how AI-assisted interfaces shape researcher behavior, trust, and decision-making. Our findings highlight design opportunities and tensions in building accessible, transparent, and agentic AI systems for social media and web research.",
+      "summary": "High-quality annotated datasets are critical for advancing computational social science (CSS) research, yet collecting, curating, and analyzing large-scale data from dynamic sources, such as online social networks (OSNs), remain persistent bottlenecks. Researchers must also trans…",
       "summary_zh": ""
     },
     {
@@ -192,49 +342,6 @@
       "summary_zh": ""
     },
     {
-      "id": "2611.20315v1",
-      "title": "Vibe Interventions: Can Users Personalize and Iterate Their Way to Behavior Change?",
-      "authors": [
-        "Sally Ahmed",
-        "Ayse Alomar",
-        "Tawab Safi",
-        "Pattie Maes",
-        "Pat Pataranutaporn"
-      ],
-      "published": "2026-11-15",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.20315v1",
-      "pdf": "https://arxiv.org/pdf/2611.20315v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "abstract": "Recent advances in large language models allow a working application to be generated from natural-language description, and is referred to as generative user interfaces. Their application to behavior change is unexplored, and we provide one of the first controlled investigations of it. We distinguish two components of authorship: iteration, the revision of a generated artifact in natural language, and personalization, the conditioning of generation on stated context. In a pre-registered between-subjects experiment (N = 300, 60 per condition), we crossed these two factors and added a static intervention as a control, yielding five conditions; participants stated a goal and received a generated intervention. The personalized generative condition ranked highest on every self-report outcome, including ownership, satisfaction, and intended adoption. Randomized iteration had no detectable effect, and higher revision counts were negatively associated with evaluative ratings. This work establishes which component of authorship carries motivational value in generative behavior change tools.",
-      "summary": "Recent advances in large language models allow a working application to be generated from natural-language description, and is referred to as generative user interfaces. Their application to behavior change is unexplored, and we provide one of the first controlled investigations…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.19036v1",
-      "title": "B2G-Agent: An LLM-Based Multi-Agent Tool for End-to-End Building-Grid Interactions",
-      "authors": [
-        "Xueyuan Cui",
-        "Qian Zhang",
-        "Xiaochen Liu",
-        "Yi Wang"
-      ],
-      "published": "2026-11-14",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.19036v1",
-      "pdf": "https://arxiv.org/pdf/2611.19036v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "abstract": "Buildings are major electricity consumers and can interact with distribution network dispatch through flexible power scheduling. These interactions require distribution network operators (DNOs) and building energy managers (BEMs) to reconcile their operational constraints and perform complex cross-field computations. The lack of cross-domain expertise and unified computational workflows could lead to inefficient or physically infeasible interactions. To address this bottleneck, we develop an end-to-end large language model (LLM)-based multi-agent tool, B2G-Agent, that bridges DNOs and BEMs. The tool deploys three collaborative agents: a Translator for bidirectional cross-domain semantic mapping via hybrid retrieval-augmented generation (RAG); an Actor for automated configuration and execution of joint simulation and optimization through directed acyclic graphs; and a Reviewer for memory-augmented reflective failure diagnosis. This workflow abstracts away cross-field modeling complexities and enables both sides to focus on high-level operational decisions. Comprehensive evaluations across 200 synthesized tasks show that B2G-Agent improves the interaction quality score from 66.71 to 85.57 and increases the task success rate from 38.0% to 69.0% over the baseline while satisfying operational constraints. The open-source tool and interface are available at https://github.com/hkuedl/B2G-Agent.",
-      "summary": "Buildings are major electricity consumers and can interact with distribution network dispatch through flexible power scheduling. These interactions require distribution network operators (DNOs) and building energy managers (BEMs) to reconcile their operational constraints and per…",
-      "summary_zh": ""
-    },
-    {
       "id": "2611.19652v1",
       "title": "LLM Facilitation of Group Decision-Making",
       "authors": [
@@ -254,115 +361,6 @@
       ],
       "abstract": "Human groups often fail to integrate information distributed across their members, converging on incorrect decisions. We ask whether large language models (LLMs) can help groups reach the correct decision in such settings. In an online, chat-based experiment, 138 three-person groups (N = 414) completed a hidden-profile hiring task that required selecting the best candidate using public information available to all group members and private information available only to individual members. The randomized human-subject experiment included three conditions: no facilitation, an individual-level LLM that messaged each member privately, and a group-level LLM that messaged the whole group. The LLM facilitation consisted of adaptive interventions that summarized the discussion, nudged quiet members, and played devil's advocate. The LLM did not know which candidate was correct. Both LLM conditions significantly increased the rate at which groups reached consensus on the correct candidate, from 32.6% without facilitation to 56.5% with LLM facilitation. LLM-facilitated groups exchanged more consensus messages signaling agreement on the group's choice. Participants in the group-level condition also disclosed significantly more information about the correct candidate, whereas those receiving individual-level facilitation repeated public information less often. Finally, group-level facilitation received more favorable usability ratings than individual-level facilitation. These results show that LLMs can deliver adaptive, theory-informed interventions that improve group decision-making, and that the design of these interventions may shape how people respond to them.",
       "summary": "Human groups often fail to integrate information distributed across their members, converging on incorrect decisions. We ask whether large language models (LLMs) can help groups reach the correct decision in such settings. In an online, chat-based experiment, 138 three-person gro…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.18230v1",
-      "title": "Personalization of Basic and Moral Values Guiding LLM-Controlled Assistant Robots",
-      "authors": [
-        "Mateusz Wozniak",
-        "Qi Gao",
-        "Agnieszka Wykowska"
-      ],
-      "published": "2026-11-13",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.18230v1",
-      "pdf": "https://arxiv.org/pdf/2611.18230v1",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "abstract": "Personal assistant robots powered by large language models (LLMs) are likely to enter everyday life within the next decade, but the values that should guide their behaviour remain largely unspecified. Current alignment practice steers a single model toward an aggregate of human values, ignoring that individual users may prefer a robot whose value profile differs from their own. We administer parallel self- and robot-targeted versions of three established psycho-metric instruments - the simplified Schwartz Values Survey (SVS), the Portrait Values Questionnaire (PVQ-21), and the Moral Foundations Questionnaire (MFQ) - to potential future users (N=22), capturing both their personal values and the values they would want an assistant robot to embody. We compare the three instruments as personalization tools using the UEQ-S and benchmark fifteen contemporary LLMs against the resulting profiles. Participants wanted their robot to score markedly lower than themselves on personal-focus values and higher on social-focus values; moral profiles were nearly identical. LLMs prompted to act as robots shifted only weakly toward the desired profile, indicating that default model behaviour and prompt engineering are no substitute for explicit value personalization.",
-      "summary": "Personal assistant robots powered by large language models (LLMs) are likely to enter everyday life within the next decade, but the values that should guide their behaviour remain largely unspecified. Current alignment practice steers a single model toward an aggregate of human v…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.17856v1",
-      "title": "DECODE: Diagnosing Interpretability Failures in Automated Interpretation Process",
-      "authors": [
-        "Dohyun Kim",
-        "Jaeung Lee",
-        "Donghee Hong",
-        "Jaemin Jo"
-      ],
-      "published": "2026-11-13",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.17856v1",
-      "pdf": "https://arxiv.org/pdf/2611.17856v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC"
-      ],
-      "abstract": "Tools for interpreting the internal representations of Large Language Models (LLMs) increasingly rely on LLMs themselves to both generate and evaluate explanations, creating a self-referential automated interpretation process with minimal human oversight. This automation raises significant reliability concerns, which are exacerbated by the absence of ground truth. In practice, it is difficult to validate explanations or to attribute interpretability failures to their source -- whether they originate from the tool's extracted representations or from the LLM used in the process. To address these challenges, we present DECODE, a visual analytics system that reintroduces human oversight into the automated interpretation process. Our approach decomposes the diagnostic workflow into three progressive stages, isolating failure sources ranging from structural defects to explanation-level misalignments. Drawing inspiration from inter-coder consensus in qualitative analysis, we utilize consensus among independently generated explanations and their evaluation metrics as a proxy for reliability. To further scale human inspection, we employ a three-phase active seeding protocol that strategically recommends high-priority instances for manual review. Finally, we demonstrate the effectiveness of our approach through a case study on 16,384 Sparse Autoencoder features, showing that it can efficiently identify and attribute interpretability failures at scale.",
-      "summary": "Tools for interpreting the internal representations of Large Language Models (LLMs) increasingly rely on LLMs themselves to both generate and evaluate explanations, creating a self-referential automated interpretation process with minimal human oversight. This automation raises s…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.13652v1",
-      "title": "How Well Do Benchmarks Evaluate LLMs' Use for Personal Health Informatics?",
-      "authors": [
-        "Fatemeh Mirhosseini",
-        "Yasaman S. Sefidgar"
-      ],
-      "published": "2026-11-10",
-      "source": "arXiv",
-      "topic": "Human-Centered AI",
-      "url": "https://arxiv.org/abs/2611.13652v1",
-      "pdf": "https://arxiv.org/pdf/2611.13652v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "abstract": "Benchmarking is a valuable technique for advancing the capabilities of Large Language Models (LLMs), including in personal health informatics. There are growing efforts on benchmark creation for personal health data activities. However, it is unclear whether and how well these efforts align with needs and considerations of personal health informatics process. Addressing this need, we first analyzed 53,587 tasks across eight benchmarks related to personal health informatics and characterized the space of benchmark design. We then contrasted our observations of design choices with personal informatics theories and empirical knowledge. We find significant mismatches between existing benchmark design and domain guidelines and understanding. This lack of alignment limits the utility of the evidence current benchmarks offer about LLM capabilities. We use domain knowledge to highlight capabilities benchmarks should include and discuss opportunities our work enables for taking a human-centered and domain-driven approach to benchmark design.",
-      "summary": "Benchmarking is a valuable technique for advancing the capabilities of Large Language Models (LLMs), including in personal health informatics. There are growing efforts on benchmark creation for personal health data activities. However, it is unclear whether and how well these ef…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.13178v1",
-      "title": "Multimodal Judges Flag, Humans Decide: A Review-and-Edit Framework for AI-Generated Product Video Ads",
-      "authors": [
-        "Anoubhav Agarwaal",
-        "Sukesh Perla",
-        "Karthikeyan Mohanraj",
-        "Susmita Ghose"
-      ],
-      "published": "2026-11-09",
-      "source": "arXiv",
-      "topic": "LLM User Simulation",
-      "url": "https://arxiv.org/abs/2611.13178v1",
-      "pdf": "https://arxiv.org/pdf/2611.13178v1",
-      "categories": [
-        "cs.CV",
-        "cs.HC",
-        "cs.MM"
-      ],
-      "abstract": "Generative pipelines can now turn every product page of an e-commerce catalog into a short video ad, but deciding whether such an ad is usable is not one good-or-bad call. We describe how we operationalized the review and editing of these ads so that both can keep pace with generation: reviewers go through each ad scene by scene and answer six questions, on the product, scene quality, pronunciation, script, sound and captions; judges built from vision-language, speech and language models file each finding under the matching question, and reviewers accept or reject each finding and add what the judges missed. Each confirmed issue then opens an edit tool matched to it. The questions and the routing from a finding to its fix do not depend on the models that generate the ad. Across 120 ads from our pipeline, reviewed with judge findings on screen, reviewers marked the product wrong on 60% of scenes, and script, caption or sound problems on under 10% each. On 60 of these ads, they marked the product wrong on 58% of scenes, far more than the 26% marked by two reviewers who later saw the ads with the judges hidden; one reviewer who saw the ads both ways marked 57% with judge findings and 19% without. On 120 blind-labeled scenes, a product judge that watches the clip with the catalog photos reached AUC 0.84, while video-quality and photo-similarity scores were close to chance. We tune the judges for recall: the product judge catches nearly all defects but also flags many clean scenes, so reviewers decide; together, the judges widen what reviewers mark and reviewers add what the judges miss. Without judge findings, one reviewer's marking faded over a session. We release a review-portal template and our review data (120 ads and 562 scenes with judge findings and human marks, plus 120 blind-labeled scenes with baseline scores) at https://github.com/anoubhav/ad-review-and-edit.",
-      "summary": "Generative pipelines can now turn every product page of an e-commerce catalog into a short video ad, but deciding whether such an ad is usable is not one good-or-bad call. We describe how we operationalized the review and editing of these ads so that both can keep pace with gener…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.13041v1",
-      "title": "Code-Grounded Agentic Explanations for Static Analysis Vulnerability Findings",
-      "authors": [
-        "Oshando Johnson",
-        "Ranjith Krishnamurthy",
-        "Rohith Kumar Shanmuganathan",
-        "Goran Piskachev",
-        "Eric Bodden"
-      ],
-      "published": "2026-11-09",
-      "source": "arXiv",
-      "topic": "LLM User Simulation",
-      "url": "https://arxiv.org/abs/2611.13041v1",
-      "pdf": "https://arxiv.org/pdf/2611.13041v1",
-      "categories": [
-        "cs.SE",
-        "cs.AI",
-        "cs.HC"
-      ],
-      "abstract": "Static application security testing (SAST) tools surface vulnerabilities early and their verdicts are rule-based and auditable. Yet developers routinely dismiss findings they cannot interpret. Large language models can supply the missing explanation, but designs that also hand the model the detection give up the auditability that makes static analysis defensible. We keep detection with the analyser and give the model only the explaining. A preliminary user study with 20 participants and a workshop with 19 practitioners yielded five requirements. Guided by these we redesigned SAFE, an open-source IntelliJ IDEA plugin that explains findings from any analyser reporting in the Static Analysis Results Interchange Format. It tiers explanations by demand, ties them to the reported data flow, and replaces the single-prompt backend with an agent that must consult the repository and the rule that fired before answering. A within-subjects crossover experiment with 24 participants compared the redesign against its predecessor. Perceived usability rose from 77.3 to 85.0 on the System Usability Scale. Actionability gained most among the explanation-quality items, the aspect both earlier studies flagged as weakest, and the odds of a correct remediation were 2.6 times higher. Triage accuracy and time per finding were indistinguishable, which we read as uninformative rather than as equivalence. Trust was the one measure that did not move, and the closing interviews indicate that grounding made findings easier to understand rather than easier to believe. Participants also drew a boundary no requirement anticipated, wanting the tool to find and explain while they judge and apply.",
-      "summary": "Static application security testing (SAST) tools surface vulnerabilities early and their verdicts are rule-based and auditable. Yet developers routinely dismiss findings they cannot interpret. Large language models can supply the missing explanation, but designs that also hand th…",
       "summary_zh": ""
     }
   ]
