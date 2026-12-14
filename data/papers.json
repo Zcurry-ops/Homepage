@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:24:57Z",
+  "updated": "2026-12-14T15:14:19Z",
   "source": "arXiv",
   "generated_by": "ai",
   "topics": [
@@ -10,6 +10,290 @@
   ],
   "count": 16,
   "papers": [
+    {
+      "id": "2612.18582v1",
+      "title": "MDO: A File Format for Teaching LLMs to Define a Design Space",
+      "authors": [
+        "Martin Lukasiewycz"
+      ],
+      "published": "2026-12-11",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.18582v1",
+      "pdf": "https://arxiv.org/pdf/2612.18582v1",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "abstract": "Large language models (LLMs) readily draft technical specifications and creative scripts in Markdown, yet autoregressive generation favors immediate commitment. On open-ended prompts, an LLM silently collapses unspoken trade-offs into a single implicit path. Static prose lists leave compatibility rules and budgets unverified, whereas sequential clarifying questions force early commitment before downstream trade-offs are visible. As a remedy, this paper presents MDO, a document format, exploration interface, and authoring workflow that embeds structured design spaces inside readable Markdown. For this purpose, an LLM generates an MDO document combining discrete, numeric, and ordering decisions with conditional text sections and option metadata. Boolean and pseudo-Boolean constraints capture cross-cutting dependencies and budgets while separating model recommendations from hard feasibility. A deterministic local solver evaluates these rules in under a second without LLM round-trips, surfacing implied choices, feasible ranges, and conflicts via unit and bound propagation. A compact authoring guide prevents common syntax slips upfront, while a local validator catches and repairs remaining structural or logical errors. As users explore choices in any order and settle decisions, progressive materialization simplifies remaining conditions and folds chosen text into plain Markdown. In controlled experiments on four data-sheet tasks across five models from two families, guided authoring achieves 100% first-pass validity at lower token cost, while open-ended authoring with a mid-tier reasoning model across 16 tasks reaches 90.6% first-pass validity (100% after one repair) and steers spaces from 25 to 10,000 feasible configurations. The open-source MDO implementation is available at https://github.com/axiomfab/mdo.",
+      "summary": "Large language models (LLMs) readily draft technical specifications and creative scripts in Markdown, yet autoregressive generation favors immediate commitment. On open-ended prompts, an LLM silently collapses unspoken trade-offs into a single implicit path. Static prose lists le…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.18514v1",
+      "title": "Who Punishes LLM Alignment? User Characteristics and the Evaluation of Ethical Response Refusals",
+      "authors": [
+        "Stefan Pasch",
+        "Min Chul Cha"
+      ],
+      "published": "2026-12-11",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.18514v1",
+      "pdf": "https://arxiv.org/pdf/2612.18514v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "abstract": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparative evaluations. While this \"refusal penalty\" is well documented, little is known about why some users accept boundary-setting behavior more readily than others. Drawing on human-computer interaction research, we argue that responses to ethical refusals depend on users' evaluative priorities when interacting with LLMs. In particular, users differ in the extent to which they prioritize safety considerations versus instrumental response qualities such as helpfulness or fluency. We further examine whether usage intensity shapes these evaluations, as frequent users may develop stronger expectations of system utility and less need for model safety. Using the PRISM alignment dataset, we examine how these factors jointly shape refusal evaluations. Our results show that safety preferences significantly mitigate negative reactions to refusals, whereas preferences for instrumental qualities, helpfulness, fluency, or creativity, do not. Heavy users penalize refusals more strongly, an effect substantially mediated by lower safety preferences. These findings suggest that acceptance of safety-aligned behavior depends primarily on users' safety orientation rather than response quality preferences, highlighting the importance of user heterogeneity in evaluating aligned AI systems.",
+      "summary": "Ethical response refusals are a key mechanism for aligning large language models (LLMs) with safety constraints, yet recent evidence shows that users systematically penalize such refusals in comparative evaluations. While this \"refusal penalty\" is well documented, little is known…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.17771v1",
+      "title": "Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures",
+      "authors": [
+        "Tim Schlippe",
+        "Mustafa Tuna",
+        "Baskhad Idrisov",
+        "Kristina Schaaff"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.17771v1",
+      "pdf": "https://arxiv.org/pdf/2612.17771v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "abstract": "Large language models (LLMs) are deployed worldwide and interact with users from diverse cultural contexts. Prior work has measured cultural alignment using survey-based frameworks such as the World Values Survey (WVS), showing that LLM responses can reflect cultural value patterns and vary across cultures [1]-[4]. However, less is known about whether such alignment exhibits temporal shifts and version effects across measurement points and GPT models, especially across languages and regional subcultures. We therefore examine WVS-based cultural alignment in the GPT model family as a dynamic property, using the WVS across five languages and ten regional subcultures. We evaluate GPT-4 at two time points (01/2024 and 09/2025) and compare it to GPT-3.5-turbo and GPT-5, measuring alignment as the normalized distance between LLM responses and human reference responses. Results reveal substantial temporal instability and language-dependent version effects: Between 01/2024 and 09/2025, GPT-4's distance to human reference responses increased in English (+31%) and German (+46%), while remaining stable in Spanish and Portuguese. At the same time point (09/2025), GPT-5 shows lower distances than GPT-4 across all five languages, whereas the end-to-end change from GPT-3.5-turbo to GPT-5 is mixed, improving for Spanish (-54%) but worsening for German (+70%). Alignment also varies across regional subcultures (e.g., EN-US vs. EN-GB) and cultural dimensions (e.g., Trust, Autonomy, Postmaterialism). These findings suggest that WVS-based cultural alignment estimates in the GPT model family should not be treated as fixed, since they can differ across measurement points, languages, regional subcultures, and model versions.",
+      "summary": "Large language models (LLMs) are deployed worldwide and interact with users from diverse cultural contexts. Prior work has measured cultural alignment using survey-based frameworks such as the World Values Survey (WVS), showing that LLM responses can reflect cultural value patter…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.16809v1",
+      "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+      "authors": [
+        "Rabea Rogge",
+        "Ahmed Abdelgayed",
+        "Erik Liu",
+        "Markus Fossdal",
+        "Awa Tendeng",
+        "Karoline Barstein",
+        "Asgeir J. Sørensen",
+        "Martin Ludvigsen"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.16809v1",
+      "pdf": "https://arxiv.org/pdf/2612.16809v1",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "abstract": "To understand the ocean on a global scale, its vastness and complexity call for coordinated robotic fleets capable of gathering and interpreting diverse data streams in real time. Such heterogeneous fleets combine not only different types of vehicles but also multimodal sources of data. However, human operators are still in the loop to meaningfully combine the information for situational awareness as a basis for decision-making at all levels, from path-planning to mission assessment. This work proposes a coordination framework integrating large language models to raise the abstraction level of human involvement. We present a dual-layer architecture: (a) a coordination layer that synthesizes vehicle states and sensor data into a unified fleet representation, and (b) a retrieval-augmented orchestration layer centered on large language model agents that integrate fleet and context data sources and apply signal temporal logic verification to proposed missions. Together, these layers are designed to achieve real-time situational awareness across heterogeneous fleets, enabling both agent and human reasoning over the complete fleet state. To lay the groundwork for a generalizable assessment, we further present an evaluation approach that integrates both human and system parameters. The framework is evaluated in a two-week field campaign in Frohavet, Norway, with a robotic fleet consisting of six vehicles of three different types.",
+      "summary": "To understand the ocean on a global scale, its vastness and complexity call for coordinated robotic fleets capable of gathering and interpreting diverse data streams in real time. Such heterogeneous fleets combine not only different types of vehicles but also multimodal sources o…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.16150v1",
+      "title": "Heads-Up Agentic Interactions: Opportunities and Challenges",
+      "authors": [
+        "Shengdong Zhao",
+        "Hai-Ning Liang",
+        "Haiming Liu",
+        "Nuwan Janaka",
+        "Ian Oakley"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.16150v1",
+      "pdf": "https://arxiv.org/pdf/2612.16150v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "abstract": "Large language models are moving from question-answering systems toward agents that plan, call tools, and execute tasks over extended periods. Building on recent work that decomposes human-AI collaboration into specification, process, and evaluation alignment, we describe three recurring human actions in delegated work: specifying a goal, monitoring progress, and evaluating output. We refer to this pattern as the Specify-Monitor-Evaluate (S-M-E) cycle. When users coordinate multiple concurrent agents, the cycle creates an intermittent rhythm of attention, with high involvement at the beginning and end of a task and lighter monitoring during autonomous execution. The interaction problem is therefore not only how to control an agent, but how to support repeated specification, monitoring, and evaluation without drawing users away from ongoing physical activity. We argue that optical see-through smart glasses are a promising platform for this problem because they combine persistent availability with situated presentation in the physical world. We identify three research challenges for heads-up agentic interaction: low-friction specification, glanceable but information-rich monitoring, and precise correction.",
+      "summary": "Large language models are moving from question-answering systems toward agents that plan, call tools, and execute tasks over extended periods. Building on recent work that decomposes human-AI collaboration into specification, process, and evaluation alignment, we describe three r…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.14917v1",
+      "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+      "authors": [
+        "Bahar İlgen"
+      ],
+      "published": "2026-12-09",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.14917v1",
+      "pdf": "https://arxiv.org/pdf/2612.14917v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "abstract": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individual traces, offering limited insight into how uncertainty evolves within and across multiple reasoning chains. This paper presents UNTRACE, a visual analytics framework for investigating uncertainty dynamics in generated reasoning traces. For each question, UNTRACE samples multiple reasoning chains, segments them into steps, and aligns semantically related steps across chains, combining token entropy and cross-chain semantic divergence to characterise step-level predictive uncertainty and semantic variability. It introduces a conceptual model of seven dynamics (emergence, accumulation, amplification, divergence, propagation, collapse, and resolution) and operationalises them as detectable patterns. Coordinated overview, trajectory, and flow views enable analysts to identify questions with unusual uncertainty dynamics, locate divergence, and relate elevated uncertainty to final-answer agreement and correctness. We evaluate UNTRACE through quantitative analysis of 500 biomedical questions across three open-weight reasoning models from two model families, including tests of pre-specified hypotheses and complementary case studies. In two of the three models, incorrect consensus was associated with a higher proportion of elevated-uncertainty positions along aligned reasoning trajectories than correct consensus. UNTRACE enables analysts to investigate uncertainty dynamics that may remain obscured by output-level assessments, even when reasoning chains agree on a final answer.",
+      "summary": "Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individual traces, offering limited insight into how uncertainty evol…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.14702v1",
+      "title": "Constrained Integration of LLMs into Interactive Decision-Support Systems: A Case Study on African Sleeping Sickness",
+      "authors": [
+        "Kevin Allain",
+        "Chansy Dieudonné Shampa",
+        "Erick Mwamba Miaka",
+        "Kat S. Rock",
+        "Cagatay Turkay"
+      ],
+      "published": "2026-12-09",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.14702v1",
+      "pdf": "https://arxiv.org/pdf/2612.14702v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "abstract": "Integrating large language models (LLMs) into visual analytics (VA) for high-stakes decision support raises a question of how much freedom to grant, and where. Our framework places each functionality of an LLM-aided VA system on two axes, the impact of a mistake and the epistemic novelty it can add, characterises candidate implementations on a four-level scale from deterministic response to free generation, and distinguishes functionalities that drive interaction from those that produce knowledge. Designers can evaluate candidate implementations for each part of their system, weighing the benefit of granting the LLM more freedom against the negative impact of the errors that freedom permits. We apply the framework to a VA prototype for African sleeping sickness elimination in the DRC, developed through participatory workshops with programme staff. In this public health context, the LLM must be held at the constrained end of the scale, and we demonstrate how certain LLM generation can be appropriate for certain tasks.",
+      "summary": "Integrating large language models (LLMs) into visual analytics (VA) for high-stakes decision support raises a question of how much freedom to grant, and where. Our framework places each functionality of an LLM-aided VA system on two axes, the impact of a mistake and the epistemic…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.14499v1",
+      "title": "Multimodal Intent Modeling in Visual Analytics: Channels, Context, and Interpretation Before and After LLMs",
+      "authors": [
+        "Dongyu Liu",
+        "Yueqiao Chen"
+      ],
+      "published": "2026-12-09",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.14499v1",
+      "pdf": "https://arxiv.org/pdf/2612.14499v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "abstract": "Visual analytics has long tried to infer what analysts want. Large language models (LLMs) let a request mix words, selections, sketches, and structured input, yet it states only part of what an analysis needs, and the system infers the rest. A plausible result can conceal an interpretation gap between what the analyst meant and what the system inferred, and she may adopt the result without seeing how her request was read. We make three contributions. First, a framework locates this gap with four questions about each request: what the analyst supplied through five channels; how the system interpreted it in context as a goal, referents, an operation, and constraints; what she can inspect and repair; and what reference checked the interpretation. Second, we use it to code 119 systems and studies (69 pre-LLM, with rules or learned models; 46 LLM-based; 4 human-interpreted) plus 6 benchmarks and compare the two cohorts. A selection usually fixes only the referent (41 of the 56 systems that accept one), and most LLM-based ones combine evidence mainly in a prompt, leaving the LLM to carry it into the query. LLM-based systems show an interpreted constraint more often, and more often without a control to change it (12 of 46, against 5 of 69). Only 11 of 119 measure agreement with what the analyst says she meant, and none since 2023 asks before she sees the system's output. Third, we trace eight open issues to five challenges with tests of progress. LLM-based systems widen what can be asked more than what analysts can change or studies check, suggesting a shift of effort from specifying a request to verifying its reading.",
+      "summary": "Visual analytics has long tried to infer what analysts want. Large language models (LLMs) let a request mix words, selections, sketches, and structured input, yet it states only part of what an analysis needs, and the system infers the rest. A plausible result can conceal an inte…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.13448v1",
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "authors": [
+        "Mingxuan Li",
+        "Jingbo Zhou",
+        "Le Zhang",
+        "Dejing Dou",
+        "Hua Wu"
+      ],
+      "published": "2026-12-08",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.13448v1",
+      "pdf": "https://arxiv.org/pdf/2612.13448v1",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "abstract": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing spreadsheet calculations. How to systematically train agents through reinforcement learning (RL) to make precise, user-specified edit actions across applications remains underexplored. A central challenge is to translate the intended effects of diverse Office operations into conditions that can be verified reliably in the saved file. We present OfficeRL, to our knowledge the first open RL environment for training Office-editing agents with verifiable rewards across Word, Excel, and PowerPoint. We unify editing tasks across the three applications by encoding the expected effects of Office operations as 675 executable rules over Office Open XML (OOXML) files. Then we use a synthesis pipeline that combines rules to create multi-goal editing tasks for documents retrieved from Common Crawl or generated by LLMs. A deterministic scorer applies the relevant rules and whole-file integrity checks to each submitted document. We train Qwen3.5-9B on these tasks in OfficeRL using group-relative RL (DPPO-TV). The resulting model, OfficeRL-9B, outperforms its base model on four external professional benchmarks (SpreadsheetBench Verified, PPT-Eval, WordEval, and OmegaUse-OfficeVal) and surpasses the larger Qwen3.5-35B-A3B on each benchmark's primary metric. Relative to Qwen3.5-9B, it improves the success rate on PPT-Eval by 20.0 percentage points and the pass rate on SpreadsheetBench Verified by 18.8 points. We openly release all assets at https://github.com/baidu-frontier-research/OfficeRL.",
+      "summary": "Large language model (LLM) agents show promise for improving productivity in knowledge work, where editing documents, spreadsheets, and presentations is a routine activity. Prior work has focused largely on application-specific tasks such as generating slides and performing sprea…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.12449v1",
+      "title": "ReCAT: Recalibrating LLM Confidence on African-Language Tasks",
+      "authors": [
+        "Bonaventure F. P. Dossou",
+        "Fréjus Laleye",
+        "Mame Diarra Toure"
+      ],
+      "published": "2026-12-08",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.12449v1",
+      "pdf": "https://arxiv.org/pdf/2612.12449v1",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "abstract": "Large language models (LLMs) often exhibit high confidence in incorrect answers, highlighting the need for reliable confidence estimation, particularly across diverse tasks and underrepresented languages. We introduce \\textsc{ReCAT} (Recalibrating LLM Confidence on African-Language Tasks), a Bayesian framework that jointly models token-level confidence signals, self-evaluation, task identity, and answer length to estimate answer correctness and quantify epistemic uncertainty. Through an extensive evaluation across eight LLM checkpoints, 13 NLP tasks, and 65 language codes on AfroBench, \\textsc{ReCAT} consistently outperforms individual confidence signals in correctness ranking, reduces Brier scores by 60.3\\% to 92.2\\% relative to self-evaluation, and preferentially attenuates confidence in incorrect answers. Leave-one-language-out experiments demonstrate strong cross-lingual calibration transfer, achieving a 78.4\\% reduction in macro-average expected calibration error relative to self-evaluation without target-language calibration labels. This robustness extends to the joint exclusion of seven overlapping linguistic groups, with additional mean absolute changes of only 0.0021 to 0.0092 across four evaluation metrics. Furthermore, posterior epistemic uncertainty increases in 97.7\\% of checkpoint-language pairs following language exclusion, demonstrating its sensitivity to missing calibration evidence. By jointly addressing confidence recalibration, cross-lingual transfer, and epistemic uncertainty, \\textsc{ReCAT} provides a principled framework for improving and characterizing the reliability of LLM predictions across African-language tasks.",
+      "summary": "Large language models (LLMs) often exhibit high confidence in incorrect answers, highlighting the need for reliable confidence estimation, particularly across diverse tasks and underrepresented languages. We introduce \\textsc{ReCAT} (Recalibrating LLM Confidence on African-Langua…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.11487v1",
+      "title": "Useful to Me, Harmful to Society: Young Adults' LLM Use, Purpose Repertoires, and Assessments of Societal Impact",
+      "authors": [
+        "Eve Spiro",
+        "Sahar Kapasi",
+        "Arin Connell",
+        "Alexis E. Block"
+      ],
+      "published": "2026-12-07",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.11487v1",
+      "pdf": "https://arxiv.org/pdf/2612.11487v1",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "abstract": "Large language models (LLMs) have become embedded in young adults' academic, professional, and personal lives, yet using these systems does not necessarily mean endorsing their broader impact on society. We conducted a cross-sectional, mixed-methods survey of 357 U.S.-based young adults (ages 18-26) to characterize their self-reported use across intensity, breadth of access, and purpose to examine how these characteristics relate to their perceptions of LLMs' impact on society. Of the 357 participants, 231 reported using LLMs. An exploratory factor analysis suggested two broad purpose dimensions: task-oriented use and personal-oriented use. Nearly half of all LLM users reported purposes spanning both dimensions, indicating that task- and personal-oriented uses commonly coexist. LLM users evaluated LLMs' impact on society more favorably than non-users, although 45% of users still rated LLMs as harmful to society. Among LLM users, societal impact evaluation ratings were associated with gender, relative use intensity, and reported purpose dimension. Of the 113 participants who provided an optional open-ended reflection, many expressed both positive and negative views, describing personal benefits alongside concerns about overreliance, epistemic risk, educational consequences, environmental costs, and institutional power. These findings demonstrate the importance of measuring LLM use, personal usefulness, and societal impact evaluation as related but distinct constructs.",
+      "summary": "Large language models (LLMs) have become embedded in young adults' academic, professional, and personal lives, yet using these systems does not necessarily mean endorsing their broader impact on society. We conducted a cross-sectional, mixed-methods survey of 357 U.S.-based young…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.11415v1",
+      "title": "Chat-First Data Analytics",
+      "authors": [
+        "Ulrich Matter"
+      ],
+      "published": "2026-12-07",
+      "source": "arXiv",
+      "topic": "LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.11415v1",
+      "pdf": "https://arxiv.org/pdf/2612.11415v1",
+      "categories": [
+        "stat.CO",
+        "cs.HC",
+        "cs.SE",
+        "econ.EM"
+      ],
+      "abstract": "Using natural language to drive data analysis is an old idea, but large language models (LLMs) have made it suddenly ubiquitous. A widely observed and concerning workflow has users upload a dataset to ChatGPT and ask for an analysis; the model generates and executes code on a remote virtual machine, producing results that are difficult to verify, difficult to reproduce, and incompatible with data-privacy requirements. This paper presents a different approach: chat-first data analytics. It rests on three principles: First, interpretation and computation are separate. Second, methods are pre-validated, not generated. Third, only metadata and aggregates are transmitted, never the dataset itself. The LLM interprets the user's intent and selects tools; pre-implemented, validated methods compute the results. prompt2analytics implements this approach as an econometrics and data analytics library in pure Rust, exposed through the Model Context Protocol (MCP) for integration with LLMs. The library exposes 143 statistical and econometric methods through the chat interface (such as regression, panel data, and time series), of which the core estimators and tests are validated against established R packages (475 entries pinned to R reference cases). We run an end-to-end evaluation of the deployed system through its web interface. It completes 95.8% of scored steps with perfect context retention across conversations. An additional single-turn benchmark over six models and 96 prompts shows that tool selection, parameter extraction, and numerical correctness can be achieved even by small models. A 3B-parameter model scores 84%, nine points below the best cloud model and within about five points of the next two. Fully private usage of prompt2analytics on modern consumer hardware is thus possible and practical.",
+      "summary": "Using natural language to drive data analysis is an old idea, but large language models (LLMs) have made it suddenly ubiquitous. A widely observed and concerning workflow has users upload a dataset to ChatGPT and ask for an analysis; the model generates and executes code on a rem…",
+      "summary_zh": ""
+    },
+    {
+      "id": "2612.09197v1",
+      "title": "Designing and Evaluating Stagnation-aware Proactive LLM Agent in Group Brainstorming",
+      "authors": [
+        "Keru Wang",
+        "Pincun Liu",
+        "Saining Xie",
+        "Ken Perlin"
+      ],
+      "published": "2026-12-05",
+      "source": "arXiv",
+      "topic": "AI-Assisted Creativity",
+      "url": "https://arxiv.org/abs/2612.09197v1",
+      "pdf": "https://arxiv.org/pdf/2612.09197v1",
+      "categories": [
+        "cs.HC"
+      ],
+      "abstract": "Idea stagnation -- where the flow, elaboration, and originality of ideas slow or halt -- is a persistent challenge in group brainstorming, usually caused by stagnation knowledge gaps, cognitive fixation, and poor interaction dynamics. Recent advances in large language models (LLMs) have enabled conversational agents that can monitor ongoing collaboration and intervene with timely, context-aware support, showing promise for improving group ideation. However, it remains unclear how such agents can proactively detect and resolve emerging stagnation, and balance assistance with user agency. In this work, we investigate the design and impact of a stagnation-aware proactive LLM agent for group brainstorming. We first conduct a formative study to identify key behavioral signals that characterize or indicate idea stagnation during collaborative ideation with reactive LLM agent available as baseline. Based on these findings, we prototype a proactive system featuring a multi-agent architecture that continuously monitors stagnation-related signals and delivers targeted interventions. We then evaluate this proactive system comparing to the reactive baseline, examining its effects on idea stagnation result, idea development, and user interaction. Our results show that our stagnation-aware proactive agent can sustain ideation momentum and foster deeper, more diverse idea development. At the same time, they reveal a tension between effective intervention and user acceptance, highlighting challenges around timing and perceived control. We conclude with design implications for building stagnation-aware proactive agents that support collaborative creativity while respecting user agency.",
+      "summary": "Idea stagnation -- where the flow, elaboration, and originality of ideas slow or halt -- is a persistent challenge in group brainstorming, usually caused by stagnation knowledge gaps, cognitive fixation, and poor interaction dynamics. Recent advances in large language models (LLM…",
+      "summary_zh": ""
+    },
     {
       "id": "2612.06886v1",
       "title": "PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests",
@@ -29,213 +313,6 @@
       ],
       "abstract": "As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capability. We introduce the Personalized Turing Test (PTT), a human-centered evaluation mechanism for assessing individual social simulation, in which authentic materials and AI-generated simulations of a named individual are distinguished through blinded comparison. To operationalize this mechanism in an initial professional setting, we develop PTT-Lab, a web-based annotation platform designed for academic writing. A corpus of 21 authors across five professional domains in Chinese and English is used to support evaluation across three simulation granularities and three information exposure levels. Outputs from a number of recent individual-simulation methods are included as evaluation baselines, while customized tasks can also be accommodated under the same protocol. Evaluators provide source judgments, confidence ratings, and evidence-grounded explanations, which are linked to textual evidence and interaction records for subsequent inspection. Together, PTT and PTT-Lab provide a unified evaluation mechanism and extensible infrastructure for systematic, human-centered research on individual social simulation.",
       "summary": "As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capability. We introduce the Personalized Turing Test (PTT), a human-centered evaluat…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2612.06575v1",
-      "title": "Evaluating the Efficacy of Emotion Steering in Large Language Model-Based Virtual Patients",
-      "authors": [
-        "Yining Wu",
-        "Reyhaneh Hosseinpour",
-        "Max Bareither",
-        "Tianshu Du",
-        "Caitlyn Pratt",
-        "Richard M. Golden",
-        "Ying Ding"
-      ],
-      "published": "2026-12-03",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.06575v1",
-      "pdf": "https://arxiv.org/pdf/2612.06575v1",
-      "categories": [
-        "cs.CL",
-        "cs.HC"
-      ],
-      "abstract": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steered to express specific emotions at different intensities while preserving the underlying clinical case. We evaluate the efficacy of emotion steering along two primary dimensions: target-emotion alignment and intensity control. We compare three prompt-based strategies (zero-shot, descriptive, and few-shot prompting) with activation-based vector injection for fear, sadness, and anger at mild and strong intensities in respiratory history-taking dialogues. The comparison is conducted on Qwen2.5-7B-Instruct (Qwen), with prompting additionally evaluated on two other models. Across 927 held-out clinician turns, GPT-5 evaluation shows higher overall target-emotion alignment for vector injection than the best prompt-based strategy on Qwen (51.4% versus 34.8%). However, few-shot prompting achieves higher intensity distinguishability for fear (83.0% versus 43.8%) and anger (78.9% versus 64.3%), whereas vector injection performs better for sadness. Steering efficacy also varies with dialogue position and emotion compatibility. Supplementary evaluation reveals lower clinical faithfulness under vector injection than the uninstructed baseline. These findings show that emotion-steering efficacy varies across methods, emotions, and dialogue contexts, and that stronger emotion alignment does not necessarily translate into better intensity control or clinical faithfulness.",
-      "summary": "Clinical communication training requires learners to recognize and respond to patients' emotional cues. Large language model (LLM)-based virtual patients offer scalable opportunities to practice with different emotional scenarios, but it remains unclear whether they can be steere…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2612.04820v1",
-      "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
-      "authors": [
-        "Xiaotong Yu",
-        "Joshua Y. Kim",
-        "HaeJin Lee",
-        "Xumou Zhang",
-        "Corinne Caillaud",
-        "Kalina Yacef"
-      ],
-      "published": "2026-12-03",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.04820v1",
-      "pdf": "https://arxiv.org/pdf/2612.04820v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC",
-        "cs.MA"
-      ],
-      "abstract": "Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most existing approaches rely on aggregated metrics (e.g. daily step counts) that fail to identify opportunity windows within a user's daily routine. Furthermore, current approaches rarely integrate dietary intake, user context and practical constraints into the analysis. We present MARPA, a multi-agent Large Language Model (LLM) framework that combines temporal PA analysis, dietary intake and user context to generate personalised PA reports containing both descriptive analyses and actionable recommendations. By employing specialised agents, including an eXplainable AI (XAI)-driven temporal agent to interpret time-series patterns, MARPA transforms high-dimensional wearable and lifestyle data into recommendations grounded in the user's specific context. We evaluated MARPA with 20 PA experts across five agent configurations. Our results show that adding temporal PA analysis increased report quality by 11.3% over an aggregated metric baseline (Holm-adjusted p = .047), while the full multi-agent integration of temporal, dietary and context agents increased quality by 34.7% (Holm-adjusted p $<$ .001). These findings demonstrate the potential of multi-agent LLM frameworks to convert temporal data on PA, diet and user context into personalised recommendations for healthier PA behaviours.",
-      "summary": "Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most existing approaches rely on aggregated metrics (e.g. daily step counts) that fail to identify op…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2612.02761v1",
-      "title": "CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics",
-      "authors": [
-        "Quyen Tran",
-        "Hieu Tran",
-        "Sutthirut Charoenphon",
-        "Brian T. Howard"
-      ],
-      "published": "2026-12-01",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.02761v1",
-      "pdf": "https://arxiv.org/pdf/2612.02761v1",
-      "categories": [
-        "cs.HC",
-        "cs.AI"
-      ],
-      "abstract": "Mathematical reasoning has been playing a crucial role in assessing the capabilities of Large Language Models (LLMs). Recent findings show that LLMs perform well in deriving the correct answers from inaccurate reasoning steps. This suggests that solution annotations in existing datasets are limited, while hinting at the overly simple or excessively difficult nature of these benchmarks. To address this, we introduce CUMath, a benchmark of 2,100 real problems from undergraduate courses with step-by-step solutions to enable evaluation of both final answers and intermediate reasoning. Moreover, current evaluations treat accuracy and reasoning separately, overlooking their joint role in problem-solving. We therefore evaluate 15 LLMs across various prompting strategies under a step-aware evaluation framework. Our results show that even advanced models often misuse symbolic methods and rely on shortcuts, leading to polished but flawed solutions. These findings highlight persistent inconsistencies in mathematical reasoning and underscore the need for improved benchmarks, evaluation frameworks, and models with stronger reasoning consistency.",
-      "summary": "Mathematical reasoning has been playing a crucial role in assessing the capabilities of Large Language Models (LLMs). Recent findings show that LLMs perform well in deriving the correct answers from inaccurate reasoning steps. This suggests that solution annotations in existing d…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2612.01745v1",
-      "title": "Gvoice-Turn: Unified Streaming ASR and Word-Level Turn Detection with Interleaved Audio-Text LLMs",
-      "authors": [
-        "Hang Shao",
-        "Jingyong Hou",
-        "Yuanbo Fang",
-        "Fei Jiang",
-        "Dong Yang"
-      ],
-      "published": "2026-12-01",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.01745v1",
-      "pdf": "https://arxiv.org/pdf/2612.01745v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "abstract": "Recent advances in spoken large language model (SLLM)-based full-duplex dialogue systems have enabled increasingly natural real-time interactions. However, accurate turn state prediction under streaming constraints remains a fundamental challenge, as the system must reliably distinguish interruptions, backchannels, and turn completion with limited context and low latency. Existing approaches typically rely on pipeline architectures, where voice activity detection (VAD), automatic speech recognition (ASR), and turn prediction are performed by separate modules. Such designs not only introduce additional latency but also prevent effective integration of semantic information from ASR into turn decision making, leading to suboptimal performance in streaming scenarios. In this work, we propose Gvoice-Turn, a unified streaming framework that jointly models ASR and turn state prediction within a single LLM-based architecture. Our model generates transcriptions while simultaneously predicting word-level turn state labels, enabling fine-grained and low-latency turn detection. Notably, the proposed model is lightweight (0.6B parameters) while maintaining strong performance. To support evaluation in realistic streaming settings, we construct a word-level streaming turn detection benchmark, which captures long-form conversational dynamics. Furthermore, we introduce a delayed decision mechanism with retrospective refinement, allowing the model to revise recent predictions using limited future context, thereby improving turn state accuracy with minimal additional latency.",
-      "summary": "Recent advances in spoken large language model (SLLM)-based full-duplex dialogue systems have enabled increasingly natural real-time interactions. However, accurate turn state prediction under streaming constraints remains a fundamental challenge, as the system must reliably dist…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.39576v1",
-      "title": "Scribe3D: Turning VR Sketch Coordinates into Registered and Editable 3D Part Programs without Training or 2D Detours",
-      "authors": [
-        "Yichen Yu",
-        "Qiao Jin"
-      ],
-      "published": "2026-11-29",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.39576v1",
-      "pdf": "https://arxiv.org/pdf/2611.39576v1",
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.HC"
-      ],
-      "abstract": "A VR sketch is drawn in 3D and placed where its object should be, yet training-free routes from a VR sketch to a 3D model pass through 2D, rendering the sketch to images and lifting the result back, and lose both depth and placement. We show that a minimal representation suffices instead: written down as coordinates in a normalized metric frame, the strokes let a general-purpose large language model (LLM) write a Blender program that builds the object as named parts in that same frame. The result is registered to the sketch, can be checked against it without ground truth, and can be edited one part at a time. On all 400 hand-drawn sketches of the VRSketch2Shape benchmark, our pipeline, Scribe3D, matches the trained state of the art without training (F-score 71.3 vs. 69.8, p = 0.005; no significant difference in the official Chamfer distance or in aligned F-score; worse in aligned Chamfer distance and normal consistency), and asking the LLM to follow the strokes strictly, a variant we tested after the fact, gives 74.1 vs. 69.5 on the 320 sketches not used to develop it. The representation, more than our prompt or pipeline, carries this: an LL3M-style multi-agent pipeline given the same coordinates reaches a comparable level and two other frontier LLMs reach the trained model's level, whereas line drawings of the strokes instead of the coordinates cost 7.8 points and a 2D detour through an image generator and an image-to-3D model reaches only 43.3. Because output and sketch share a frame, the strokes lie a median 0.54% of the sketch size from the surface without registration, and a 45-degree rotation costs 4.9 points against 25.2 for the trained model. Because the program has named parts, all 499 untouched parts were rebuilt bit-identically across 59 single-part text edits, whereas re-sketching with the trained model ignores the edit or moves the rest of the shape.",
-      "summary": "A VR sketch is drawn in 3D and placed where its object should be, yet training-free routes from a VR sketch to a 3D model pass through 2D, rendering the sketch to images and lifting the result back, and lose both depth and placement. We show that a minimal representation suffices…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.38986v1",
-      "title": "DIPSY: Evaluating Diagnostic Information Acquisition in LLM-Based Psychiatric Interviews",
-      "authors": [
-        "Jisu Shin",
-        "Migyeong Kang",
-        "Jihyun Kim",
-        "Hangyeol Yoo",
-        "KyungTae Lim",
-        "Jihyun An",
-        "Alice Oh",
-        "Jinyoung Han"
-      ],
-      "published": "2026-11-28",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.38986v1",
-      "pdf": "https://arxiv.org/pdf/2611.38986v1",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.CY",
-        "cs.HC"
-      ],
-      "abstract": "Large language models (LLMs) are increasingly evaluated in multi-turn mental health assessment, where diagnosis depends not only on interpreting the information already available, but also on identifying what remains unknown and asking appropriate questions to obtain it. We refer to this capability as diagnostic information acquisition (DIA). However, existing mental health benchmarks typically present models with fixed diagnostic information and focus on final diagnostic outcomes, offering limited insight into how models acquire evidence through interaction. We introduce DIPSY, a controlled framework for evaluating DIA in multi-turn psychiatric interviews. DIPSY uses a profile-grounded patient simulator that selectively discloses diagnostic evidence in response to the doctor model's questions, allowing the acquisition process to be tracked throughout the dialogue. It evaluates the doctor along four dimensions: hypothesis quality, question quality, efficiency, and decision quality. Across multiple doctor LLMs and evaluation settings, we find that models with similar final accuracy exhibit substantial differences in hypothesis coverage, question effectiveness, interview efficiency, and evidence sufficiency.",
-      "summary": "Large language models (LLMs) are increasingly evaluated in multi-turn mental health assessment, where diagnosis depends not only on interpreting the information already available, but also on identifying what remains unknown and asking appropriate questions to obtain it. We refer…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.38626v1",
-      "title": "Glassbox: Argument Maps for Interpretable, Inspectable, and Interactive LLM Reasoning",
-      "authors": [
-        "Bartlomiej Nowak",
-        "Vladimir Kirill Bickov",
-        "Egor Georgievskii",
-        "Ioannis Pantidis",
-        "Fiodar Prystauka"
-      ],
-      "published": "2026-11-28",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.38626v1",
-      "pdf": "https://arxiv.org/pdf/2611.38626v1",
-      "categories": [
-        "cs.HC"
-      ],
-      "abstract": "Large language models (LLMs) often give confident answers backed by reasoning that is flawed or unfaithful to their decision process. Chain-of-thought (CoT) prompting exposes this reasoning, but only as unstructured free text that is hard to analyze systematically and offers no guarantee of faithfulness. We present Glassbox, a chat system that pairs each LLM answer with an argument map, making the model's stated reasoning interpretable, inspectable, and interactive. Each map is a typed graph of claims and their relations, built in one of four argumentation frameworks. While the answer streams, an ensemble of LLM judges assesses each map and the generating model repairs any that fail, with every verdict and its feedback visible to users. For quantitative (QBAF) and Bayesian maps, users can also contest the reasoning by adjusting, adding, or removing nodes. Across three benchmarks and two models, reasoning through argument maps incurs no systematic loss of accuracy relative to CoT. Glassbox thus makes LLM reasoning structured, auditable, and contestable without sacrificing performance.",
-      "summary": "Large language models (LLMs) often give confident answers backed by reasoning that is flawed or unfaithful to their decision process. Chain-of-thought (CoT) prompting exposes this reasoning, but only as unstructured free text that is hard to analyze systematically and offers no g…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.37352v1",
-      "title": "Towards Human-Like Interaction: A Structured Psychological Computation Framework for Persistent Personality, Dynamic Affect, and Experiential Learning",
-      "authors": [
-        "Haotian Lan"
-      ],
-      "published": "2026-11-27",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.37352v1",
-      "pdf": "https://arxiv.org/pdf/2611.37352v1",
-      "categories": [
-        "cs.AI",
-        "cs.HC"
-      ],
-      "abstract": "Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological computing framework operating independently of the general-purpose language model responsible for linguistic interaction. PMM maintains personality, affective, cognitive, and experiential states and connects them to action evaluation, self-monitoring, and long-term updating. Five experiments examined personality conditioning, cognitive appraisal, affect-related behavior, record-grounded self-evaluation, and longitudinal learning. Experiments E01-E04 yielded 457 complete records. In E01, PMM achieved task quality comparable to persona prompting: 62 of 64 matched decisions retained the same core action, while mean final response length decreased by 67.98%, with substantially greater internal token use. E02 identified trait-specific contributions to action appraisal despite frequent convergence in final choices. E03 observed differences in expression and appraisal, alongside discrepancies between assigned and effective runtime affective states. E04 distinguished maintained choices, implementation adjustments, and core decision changes through record-grounded self-evaluation. In E05, 48 longitudinal trajectories comprising 576 events showed experience-dependent personality changes that preserved initial individual differences and increased changes in responsibility planning relative to memory-only learning. These findings provide a computational approach for tracing persistent psychological states through decision-making, short-term dynamics, self-evaluation, and experiential development.",
-      "summary": "Personality-conditioned large language models can exhibit distinctive social behavior, but how persistent psychological states shape decisions and develop through experience remains difficult to examine. We present the Psychological Modeling Module (PMM), a stateful psychological…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.36012v1",
-      "title": "CHiLLER: Calibrated Human-in-the-Loop Short-Answer Grading with Grounded Feedback",
-      "authors": [
-        "Pranav Raikote",
-        "Korbinian Randl",
-        "Ioanna Miliou",
-        "Panagiotis Papapetrou"
-      ],
-      "published": "2026-11-26",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.36012v1",
-      "pdf": "https://arxiv.org/pdf/2611.36012v1",
-      "categories": [
-        "cs.CL",
-        "cs.HC",
-        "cs.IR"
-      ],
-      "abstract": "Large Language Models (LLMs) offer promising capabilities for automated grading, but their adoption in educational assessment raises concerns about grading reliability, transparency, and student data privacy. We present CHiLLER, an on-premise, human-in-the-loop grading system built on open-weight LLMs. The system combines calibrated confidence-based routing, which selectively defers uncertain predictions to teachers, with gradient-based token attribution and retrieval-grounded feedback from course materials. Teachers can inspect predictions, adjust grades, and provide corrections for subsequent model adaptation. Evaluated on 180 held-out student answers, the system routes only 16.1% of answers for human review while capturing 75% of large grading errors. By integrating selective grading, explainability, and source-grounded feedback in a locally deployable architecture, CHiLLER offers a practical approach to AI-assisted assessment that preserves teacher oversight and avoids transmitting student data to external providers.",
-      "summary": "Large Language Models (LLMs) offer promising capabilities for automated grading, but their adoption in educational assessment raises concerns about grading reliability, transparency, and student data privacy. We present CHiLLER, an on-premise, human-in-the-loop grading system bui…",
       "summary_zh": ""
     },
     {
@@ -262,29 +339,6 @@
       "summary_zh": ""
     },
     {
-      "id": "2611.31532v1",
-      "title": "Can LLM-Simulated Respondents Pre-Test Survey Questions? Evidence From Preregistered Prospective Validation",
-      "authors": [
-        "Sristi Bafna",
-        "Mac MacComas",
-        "Michael Bader",
-        "Kristina Gligorić"
-      ],
-      "published": "2026-11-23",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.31532v1",
-      "pdf": "https://arxiv.org/pdf/2611.31532v1",
-      "categories": [
-        "cs.CL",
-        "cs.HC",
-        "cs.SI"
-      ],
-      "abstract": "Large language models (LLMs) can be conditioned to simulate behavioral responses, including survey responses, but it remains unclear whether and how these simulations can support downstream research tasks. Here, we evaluate whether simulated respondents can support pre-testing new candidate survey questions before fielding them, operationalized as prioritizing candidate survey items. Specifically, we rank candidate questions by their mean responses, which can reveal ceiling or floor effects; their variance, which indicates whether responses contain meaningful variation; and differences between subpopulations, which indicate whether questions capture distinctions between relevant groups within a population. We introduce a preregistered, prospective evaluation that commits model predictions before target human responses exist, ruling out memorization of those responses by design. Using two waves of a local survey (2025: N = 1,271; 2026: N = 1,161), we built simulated respondents from 2025 participants and preregistered GPT-4.1 predictions for 22 questions introduced in 2026. Simulations accurately ranked questions by mean responses (Spearman \\r{ho} = 0.71) and anticipated which questions distinguished city from county residents (\\r{ho} = 0.88), Black from White residents (\\r{ho} = 0.68), and employed from unemployed residents (\\r{ho} = 0.57), suggesting simulations can help prioritize questions before fielding. More broadly, our prospective, preregistered design provides a general framework for evaluating AI simulations without contamination from memorized target outcomes.",
-      "summary": "Large language models (LLMs) can be conditioned to simulate behavioral responses, including survey responses, but it remains unclear whether and how these simulations can support downstream research tasks. Here, we evaluate whether simulated respondents can support pre-testing ne…",
-      "summary_zh": ""
-    },
-    {
       "id": "2611.30674v1",
       "title": "The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing",
       "authors": [
@@ -300,76 +354,6 @@
       ],
       "abstract": "Usability testing depends on people, and people's time does not speed up at the pace that software production demands. Large language models (LLMs) now promise to remove people from testing by generating simulated users that browse websites, answer questionnaires and give interviews. This paper examines how academic research understands that promise. It combines a critical literature review with a genealogical reading that follows the simulated user from the cognitive models of the 1980s to current generative agents. The paper makes four claims. First, testing without the user is an old aim of human-computer interaction (HCI), and cost has always justified it. Second, the validity criterion for user models shifted from predictive precision to believability, and recent studies that return to precision report weak results. Third, simulated participants conflict with the values of academic research and with methods that treat participation as a political right, with Participatory Design as the limit case. Fourth, the Latin American literature found in this review uses generative AI to support expert inspection and contains no study of synthetic users. That gap leaves open questions about who gets represented and about research ethics regulation in Brazil. The paper closes with an agenda of open problems. As part of its method, it reports that the review itself used an LLM as research assistant, and it discusses what that implies.",
       "summary": "Usability testing depends on people, and people's time does not speed up at the pace that software production demands. Large language models (LLMs) now promise to remove people from testing by generating simulated users that browse websites, answer questionnaires and give intervi…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.28870v1",
-      "title": "Postpartum Sense-Making and AI in a Fragmented Care System",
-      "authors": [
-        "Diana Freed",
-        "Maja Mishevska"
-      ],
-      "published": "2026-11-21",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.28870v1",
-      "pdf": "https://arxiv.org/pdf/2611.28870v1",
-      "categories": [
-        "cs.HC",
-        "cs.CY"
-      ],
-      "abstract": "Postpartum women must navigate health information across a fragmented landscape of clinicians, peers, online communities, influencers, and, increasingly, large language models (LLMs). Existing evaluations of LLMs in health contexts primarily ask whether systems provide accurate, safe, and readable information. We argue that these criteria, while essential, are insufficient for understanding how LLMs may affect postpartum care. LLMs enter an information ecology in which women are already required to reconcile competing forms of expertise, determine whether their experiences are normal or concerning, and decide when and where to seek care. At the same time, online representations of motherhood and femininity shape which postpartum experiences are made visible and what forms of self-management are expected of women. Drawing together research on postpartum care gaps, online help-seeking, influencer cultures, gendered responsibility, and AI-supported health information, we position LLMs as emerging intermediaries within this broader care infrastructure. We argue that evaluating postpartum AI requires examining not only information quality, but also how these systems shape epistemic coordination, transitions to formal care, and the distribution of responsibility for making fragmented systems of care work.",
-      "summary": "Postpartum women must navigate health information across a fragmented landscape of clinicians, peers, online communities, influencers, and, increasingly, large language models (LLMs). Existing evaluations of LLMs in health contexts primarily ask whether systems provide accurate,…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.28823v1",
-      "title": "When Being Wrong Is Right: Reverse-Capability Audio CAPTCHAs through Psychoacoustic Design",
-      "authors": [
-        "Mingjie Bao",
-        "Yu Dai",
-        "Guangke Chen",
-        "Guozhu Meng"
-      ],
-      "published": "2026-11-21",
-      "source": "arXiv",
-      "topic": "LLM User Simulation",
-      "url": "https://arxiv.org/abs/2611.28823v1",
-      "pdf": "https://arxiv.org/pdf/2611.28823v1",
-      "categories": [
-        "cs.CR",
-        "cs.AI",
-        "cs.HC",
-        "cs.SD"
-      ],
-      "abstract": "Large audio-language models (LALMs) have recently been shown to bypass audio CAPTCHAs designed around limitations of automatic speech recognition. To address this threat, we introduce reverse-capability verification, a general CAPTCHA framework that reverses the conventional human-easy, machine-hard relationship with respect to the physical ground truth. It selects challenges in which stable human perceptual limitations cause the human-reference answer to differ from the physical ground truth, while machine analysis tends toward that truth. Because the verifier accepts the human-reference answer, advanced solver capabilities and resulting improved recovery of the physical ground truth may instead strengthen the human-machine separation. We instantiate the framework through psychoacoustics and design two audio CAPTCHAs: HIPI, a classification task, and YINGCHEN, a counting task, together with their conjunctive composition. Across seven LALMs and eight attack strategies, the maximum observed machine acceptance rates are 19%, 17%, and 3% for HIPI, YINGCHEN, and their composition, respectively, compared with 45-100% for nine prior schemes. A multidimensional human usability study yields corresponding human acceptance rates of 78%, 90%, and 76%, while maintaining competitive efficiency and satisfaction. Further analysis demonstrates that advanced LALMs tend toward physical ground truth. These results show that reverse-capability verification substantially reduces machine acceptance while retaining high human acceptance through an approach different from conventional CAPTCHAs.",
-      "summary": "Large audio-language models (LALMs) have recently been shown to bypass audio CAPTCHAs designed around limitations of automatic speech recognition. To address this threat, we introduce reverse-capability verification, a general CAPTCHA framework that reverses the conventional huma…",
-      "summary_zh": ""
-    },
-    {
-      "id": "2611.25577v1",
-      "title": "Design and Evaluation of Epira: An Automated Interview System for Case Investigation and Contact Tracing",
-      "authors": [
-        "Ishita Asnani",
-        "Shaghayegh Fazliani",
-        "Zachary Ryan",
-        "Kriyoshig Prasai",
-        "Chirag Kumar",
-        "Indra Gonzalez Ojeda",
-        "Marc Lipsitch",
-        "Madeleine Udell"
-      ],
-      "published": "2026-11-19",
-      "source": "arXiv",
-      "topic": "LLM Evaluation",
-      "url": "https://arxiv.org/abs/2611.25577v1",
-      "pdf": "https://arxiv.org/pdf/2611.25577v1",
-      "categories": [
-        "cs.LG",
-        "cs.HC"
-      ],
-      "abstract": "Objective: Case investigation and contact tracing are labor-intensive. Web forms struggle when respondents need clarification before disclosing contacts, and open-ended chatbots may deviate from protocols. We developed and evaluated Epira, a protocol-controlled large language model (LLM) interviewer for multi-disease case investigation and contact tracing. Materials and Methods: Epira pairs LLM dialogue with a rule-based controller enforcing required questions, safety handoffs, and a structured case record, and adapts to new diseases by questionnaire upload. Local (Qwen2.5) and cloud (GPT-5.4) backends were tested. Study 1 used 108 simulated cases with ground-truth fields and contacts for measles and gonorrhea under Epira and open-ended conditions (864 sessions). Study 2 enrolled 72 volunteers in a 2$\\times$2 disease-by-model interview assessing completion, usability, acceptability, and trust. Results: Across Study 1, Epira with a local LLM captured 88.9% of required fields and 60.1% of ground-truth contacts. Open-ended interviewers recovered 31.1-41.9 percentage points fewer required fields than the same models in Epira. In Study 2, completion was 100%; mean adapted System Usability Scale (SUS) was 82.95 $\\pm$ 16.17 on a 0-100 scale and mean trust was 3.85 $\\pm$ 0.77 on a 1-5 scale. Discussion: Protocol control drove completeness more than model choice. Local and cloud deployments produced similar records, supporting privacy-preserving local use with human review of routed interviews and missed contacts. Conclusion: Epira recovers required fields and contacts under diverse disclosure conditions, works with local and cloud LLMs, and received favorable usability and trust ratings.",
-      "summary": "Objective: Case investigation and contact tracing are labor-intensive. Web forms struggle when respondents need clarification before disclosing contacts, and open-ended chatbots may deviate from protocols. We developed and evaluated Epira, a protocol-controlled large language mod…",
       "summary_zh": ""
     }
   ]
