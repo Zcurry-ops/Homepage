@@ -46,6 +46,9 @@ OPENAI_API_KEY=sk-xxx   python3 scripts/update_radar.py   # 或用 GPT 生成总
 3. `.github/workflows/radar.yml` 已配置为每周一自动运行，也可在 **Actions** 页面手动
    点击 “Run workflow”。它会刷新 `data/papers.json` 并自动提交。
 
+配置了密钥但中文摘要未全部生成时，当次 Actions 运行会显示警告及完成篇数。
+论文仍照常更新，缺少中文摘要的条目继续显示英文；若服务返回 HTTP 401，脚本会跳过本轮剩余的翻译请求。
+
 ### 调整追踪的方向 / 关键词
 
 编辑 `scripts/update_radar.py` 顶部的 `TOPICS` 列表即可（主题标签 + arXiv 检索表达式）。

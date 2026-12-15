@@ -20,7 +20,7 @@ Designed to run in GitHub Actions on a weekly cron (see .github/workflows/radar.
 Only depends on the Python standard library unless AI summaries are enabled.
 """
 
-import os, sys, json, time, html, re, urllib.parse, urllib.request
+import os, sys, json, time, html, re, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from xml.etree import ElementTree as ET
 
@@ -139,8 +139,23 @@ def ai_summarize(papers):
             if zh:
                 p["summary_zh"] = zh
             time.sleep(0.5)
+        except urllib.error.HTTPError as e:
+            print(f"  AI summary failed for {p['id']}: HTTP {e.code}", file=sys.stderr)
+            if e.code == 401:
+                print("  LLM authentication rejected; skipping remaining translation requests.",
+                      file=sys.stderr)
+                break
         except Exception as e:
-            print(f"  AI summary failed for {p['id']}: {e}", file=sys.stderr)
+            print(f"  AI summary failed for {p['id']}: {type(e).__name__}", file=sys.stderr)
+
+    translated = sum(bool(p["summary_zh"]) for p in papers)
+    if papers and translated < len(papers):
+        message = (f"Research Radar Chinese summaries: {translated}/{len(papers)} available. "
+                   "Papers without Chinese summaries will use English.")
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            print("::warning title=Research Radar translation incomplete::" + message)
+        else:
+            print("Warning: " + message, file=sys.stderr)
     return papers
 
 
@@ -150,9 +165,13 @@ def _extract_json(text):
         return "", ""
     try:
         d = json.loads(m.group(0))
-        return d.get("en", "").strip(), d.get("zh", "").strip()
-    except Exception:
+    except json.JSONDecodeError:
         return "", ""
+
+    def clean(value):
+        return value.strip() if isinstance(value, str) else ""
+
+    return clean(d.get("en")), clean(d.get("zh"))
 
 
 def _call_anthropic(key, prompt):
@@ -199,12 +218,15 @@ def main():
         time.sleep(3)  # be polite to arXiv (they ask ~1 request / 3s)
 
     papers = sorted(collected.values(), key=lambda p: p["published"], reverse=True)[:KEEP_TOTAL]
+    fallback_summaries = [p["summary"] for p in papers]
     papers = ai_summarize(papers)
 
+    used_ai = any(p["summary_zh"] or p["summary"] != fallback
+                  for p, fallback in zip(papers, fallback_summaries))
     out = {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "arXiv",
-        "generated_by": "ai" if (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("OPENAI_API_KEY")) else "abstract",
+        "generated_by": "ai" if used_ai else "abstract",
         "topics": [t for t, _ in TOPICS],
         "count": len(papers),
         "papers": papers,
